@@ -1,15 +1,12 @@
-import './materialize.min.css';
-import Cabecalho from './Cabecalho';
-import CartaoPerfil from './CartaoPerfil';
-import Rodape from './Rodape';
+import Cabecalho from './components/Cabecalho';
+import CartaoPerfil from './components/CartaoPerfil';
+import Rodape from './components/Rodape';
 
 function App() {
   return (
     <div>
       <Cabecalho />
-      <main>
-        <CartaoPerfil />
-      </main>
+      <CartaoPerfil />
       <Rodape />
     </div>
   );
